@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "NGPC: Natural-Gradient Predictive Coding"
+message: "If you use this software in your research, please cite it as below."
+type: software
+authors:
+  - family-names: "NGPC Contributors"
+repository-code: "https://github.com/eating-and-drinking/NGPC"
+abstract: >
+  Natural-Gradient Predictive Coding (NGPC) is a biologically-plausible
+  learning algorithm that implements natural gradient descent on a
+  score-matching objective via strictly local, continuous-time dynamics.
+  Backpropagation is recovered as the degenerate first-order limit.
+keywords:
+  - predictive coding
+  - natural gradient
+  - biologically plausible learning
+  - score matching
+license: MIT
+version: 0.1.0
+date-released: "2026-05-24"
+preferred-citation:
+  type: article
+  title: "Predictive Coding is Implicit Natural Gradient Descent on a Score-Matching Objective"
+  authors:
+    - family-names: "NGPC Contributors"
+  year: 2026
+  note: "In preparation"
